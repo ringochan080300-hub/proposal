@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Will you be my husband?</title>
+
+<style>
+  body{
+    text-align:center;
+    font-family: Arial, sans-serif;
+    background:#ffeef2;
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+  }
+
+  h1{
+    font-size:40px;
+    margin-bottom:40px;
+  }
+
+  button{
+    font-size:20px;
+    padding:15px 30px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+  }
+
+  #yes{
+    background:#ff6b81;
+    color:white;
+  }
+
+  #no{
+    position:absolute;
+    background:#555;
+    color:white;
+  }
+</style>
+
+</head>
+
+<body>
+
+<h1>Will you be my husband? 💍</h1>
+
+<button id="yes" onclick="alert('Yay!!!I love you so much 💕')">Yes</button>
+<button id="no">No</button>
+
+<script>
+const noButton = document.getElementById("no");
+
+noButton.addEventListener("mouseover", () => {
+
+  const x = Math.random() * (window.innerWidth - 100);
+  const y = Math.random() * (window.innerHeight - 50);
+
+  noButton.style.left = x + "px";
+  noButton.style.top = y + "px";
+});
+</script>
+
+</body>
+</html>
